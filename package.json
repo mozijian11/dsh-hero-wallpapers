@@ -1,0 +1,58 @@
+{
+  "name": "dsh-hero-wallpapers",
+  "version": "1.0.0",
+  "description": "Honor of Kings hero and skin wallpaper gallery with a sidebar entry, official catalog updates, and one-click DSH backgrounds.",
+  "license": "MIT",
+  "author": "mozijian11",
+  "homepage": "https://github.com/mozijian11/dsh-hero-wallpapers#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mozijian11/dsh-hero-wallpapers.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mozijian11/dsh-hero-wallpapers/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "honor-of-kings",
+    "wallpapers",
+    "theme"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "data",
+    "scripts",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}
