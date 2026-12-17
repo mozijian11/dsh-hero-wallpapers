@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <defs>
+    <linearGradient id="hokwp-pv-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#281019"/>
+      <stop offset="0.55" stop-color="#180910"/>
+      <stop offset="1" stop-color="#0e060a"/>
+    </linearGradient>
+    <linearGradient id="hokwp-pv-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6d188"/>
+      <stop offset="0.55" stop-color="#e1a84c"/>
+      <stop offset="1" stop-color="#b96c32"/>
+    </linearGradient>
+    <linearGradient id="hokwp-pv-active" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d54b47" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#8b2b3b" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="hokwp-pv-art" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#381133"/>
+      <stop offset="0.35" stop-color="#9a2c45"/>
+      <stop offset="0.68" stop-color="#df6a49"/>
+      <stop offset="1" stop-color="#f5c36f"/>
+    </linearGradient>
+    <radialGradient id="hokwp-pv-sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff2c4"/>
+      <stop offset="0.55" stop-color="#ffc76e"/>
+      <stop offset="1" stop-color="#e7864a" stop-opacity="0.2"/>
+    </radialGradient>
+    <linearGradient id="hokwp-pv-mini-bg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#4c1235"/>
+      <stop offset="0.55" stop-color="#a63341"/>
+      <stop offset="1" stop-color="#e69a58"/>
+    </linearGradient>
+    <linearGradient id="hokwp-pv-tile1" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#4a1b4b"/>
+      <stop offset="0.6" stop-color="#c34a56"/>
+      <stop offset="1" stop-color="#f0a65b"/>
+    </linearGradient>
+    <linearGradient id="hokwp-pv-tile2" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#16324f"/>
+      <stop offset="0.6" stop-color="#2d6c8d"/>
+      <stop offset="1" stop-color="#9ccfc0"/>
+    </linearGradient>
+    <linearGradient id="hokwp-pv-tile3" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#3a1f14"/>
+      <stop offset="0.6" stop-color="#a85b2d"/>
+      <stop offset="1" stop-color="#e6b866"/>
+    </linearGradient>
+    <linearGradient id="hokwp-pv-tile4" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#241844"/>
+      <stop offset="0.6" stop-color="#6b3a8a"/>
+      <stop offset="1" stop-color="#d187b5"/>
+    </linearGradient>
+    <clipPath id="hokwp-pv-art-clip">
+      <rect x="160" y="68" width="300" height="152" rx="13"/>
+    </clipPath>
+    <clipPath id="hokwp-pv-mini-clip">
+      <rect x="480" y="76" width="120" height="134" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <rect x="6" y="6" width="628" height="288" rx="24" fill="url(#hokwp-pv-bg)"/>
+  <rect x="6.75" y="6.75" width="626.5" height="286.5" rx="23.25" fill="none" stroke="#69303b" stroke-width="1.5"/>
+  <circle cx="584" cy="18" r="110" fill="#e8b45c" opacity="0.06"/>
+  <circle cx="64" cy="286" r="120" fill="#cb4a48" opacity="0.08"/>
+
+  <!-- DSH navigation column -->
+  <rect x="28" y="22" width="108" height="256" rx="14" fill="#231019" stroke="#5a2833"/>
+  <rect x="42" y="34" width="22" height="22" rx="6" fill="#3a1721"/>
+  <rect x="47" y="40.5" width="12" height="9.5" rx="2.2" fill="none" stroke="#f1c36c" stroke-width="1.5"/>
+  <circle cx="55.5" cy="44" r="1.15" fill="#f1c36c"/>
+  <path d="M48.6 48.2l2.6-2.5 2 2 1.5-1.4 2.8 2.3" fill="none" stroke="#f1c36c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="44" y="70" width="74" height="5" rx="2.5" fill="#7c4c59" opacity="0.75"/>
+  <rect x="36" y="86" width="92" height="24" rx="8" fill="url(#hokwp-pv-active)"/>
+  <rect x="45" y="93" width="12" height="10" rx="2.3" fill="none" stroke="#fff3df" stroke-width="1.5"/>
+  <circle cx="53.5" cy="96.5" r="1.2" fill="#fff3df"/>
+  <path d="M46.5 101l2.5-2.4 1.9 1.9 1.5-1.3 2.8 2.2" fill="none" stroke="#fff3df" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="64" y="95.5" width="52" height="5" rx="2.5" fill="#fff3df" opacity="0.92"/>
+  <rect x="44" y="120" width="9" height="9" rx="2.5" fill="#7c4c59" opacity="0.65"/>
+  <rect x="60" y="122" width="48" height="5" rx="2.5" fill="#7c4c59" opacity="0.65"/>
+  <rect x="44" y="144" width="9" height="9" rx="2.5" fill="#7c4c59" opacity="0.65"/>
+  <rect x="60" y="146" width="58" height="5" rx="2.5" fill="#7c4c59" opacity="0.65"/>
+  <rect x="44" y="248" width="9" height="9" rx="2.5" fill="#7c4c59" opacity="0.65"/>
+  <rect x="60" y="250" width="44" height="5" rx="2.5" fill="#7c4c59" opacity="0.65"/>
+
+  <!-- Gallery toolbar -->
+  <rect x="152" y="34" width="106" height="9" rx="4.5" fill="#f7ead7" opacity="0.92"/>
+  <rect x="152" y="49" width="172" height="5" rx="2.5" fill="#c19c97" opacity="0.55"/>
+  <rect x="486" y="27" width="60" height="21" rx="8" fill="#3b1721" stroke="#e8b45c" stroke-opacity="0.45"/>
+  <circle cx="496" cy="37.5" r="2.2" fill="none" stroke="#e8b45c" stroke-width="1.2"/>
+  <rect x="502" y="35.5" width="32" height="4" rx="2" fill="#e8b45c" opacity="0.85"/>
+  <rect x="554" y="27" width="54" height="21" rx="8" fill="url(#hokwp-pv-gold)"/>
+  <path d="M568 34.5a4 4 0 0 1 6-3.4M574 34.5v-3.4h-3.4M574 41a4 4 0 0 1-6 3.4M568 41v3.4h3.4" fill="none" stroke="#2a1119" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="582" y="35.5" width="18" height="4" rx="2" fill="#2a1119" opacity="0.7"/>
+
+  <!-- Main wallpaper stage -->
+  <g clip-path="url(#hokwp-pv-art-clip)">
+    <rect x="160" y="68" width="300" height="152" fill="url(#hokwp-pv-art)"/>
+    <circle cx="378" cy="112" r="58" fill="none" stroke="#ffe4ad" stroke-opacity="0.16" stroke-width="2"/>
+    <circle cx="378" cy="112" r="40" fill="url(#hokwp-pv-sun)"/>
+    <circle cx="378" cy="112" r="29" fill="#ffe6a9" opacity="0.88"/>
+    <path d="M214 124c34-34 76-44 112-30 27 10 38 31 31 48" fill="none" stroke="#ffdda0" stroke-opacity="0.36" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M232 150c28-22 58-28 88-18 27 9 50 6 72-9" fill="none" stroke="#ffdda0" stroke-opacity="0.22" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M160 186c30-22 60-30 90-18 14-25 43-38 73-30 22 6 38 18 51 35 20-14 47-19 86 2v35H160z" fill="#6d1b3a" opacity="0.72"/>
+    <path d="M160 197c34-23 68-24 102-12 31-22 66-29 104-9 26-10 63-6 94 10v34H160z" fill="#3b1027" opacity="0.92"/>
+    <path d="M160 210c38-14 78-12 118-2 39-11 80-12 122-2 22-6 42-5 60 1v13H160z" fill="#220916"/>
+    <g fill="#ffe6ad">
+      <circle cx="214" cy="92" r="1.4" opacity="0.7"/>
+      <circle cx="252" cy="80" r="1" opacity="0.5"/>
+      <circle cx="314" cy="90" r="1.2" opacity="0.55"/>
+      <circle cx="430" cy="96" r="1.3" opacity="0.6"/>
+      <circle cx="444" cy="132" r="1" opacity="0.45"/>
+      <circle cx="196" cy="158" r="1" opacity="0.4"/>
+    </g>
+    <path d="M160 170c64-10 154-10 300 0v50H160z" fill="#190810" opacity="0.64"/>
+    <rect x="176" y="190" width="96" height="8" rx="4" fill="#fff4e2" opacity="0.95"/>
+    <rect x="176" y="204" width="62" height="4" rx="2" fill="#fff4e2" opacity="0.55"/>
+    <rect x="402" y="197" width="46" height="15" rx="5" fill="#fff4e2" fill-opacity="0.16" stroke="#fff4e2" stroke-opacity="0.45"/>
+    <circle cx="412" cy="204.5" r="2.2" fill="none" stroke="#fff4e2" stroke-width="1.2" opacity="0.85"/>
+    <rect x="418" y="203" width="22" height="3.2" rx="1.6" fill="#fff4e2" opacity="0.78"/>
+  </g>
+  <rect x="160" y="68" width="300" height="152" rx="13" fill="none" stroke="#f0c16d" stroke-opacity="0.3"/>
+
+  <!-- Skin thumbnail strip -->
+  <rect x="160" y="232" width="34" height="26" rx="8" fill="url(#hokwp-pv-tile1)" stroke="#f0c16d" stroke-width="1.8"/>
+  <circle cx="182" cy="240" r="3.4" fill="#ffe3aa" opacity="0.9"/>
+  <path d="M165 253l7-7 5 5 4-4 8 7" fill="none" stroke="#ffe9c2" stroke-opacity="0.65" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="202" y="232" width="34" height="26" rx="8" fill="url(#hokwp-pv-tile2)" stroke="#6a3340"/>
+  <circle cx="224" cy="240" r="3.2" fill="#eaf7ff" opacity="0.82"/>
+  <path d="M207 252l6-6 4 4 4-3 7 6" fill="none" stroke="#e3f6ff" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="244" y="232" width="34" height="26" rx="8" fill="url(#hokwp-pv-tile3)" stroke="#6a3340"/>
+  <circle cx="266" cy="240" r="3.2" fill="#ffe9bd" opacity="0.9"/>
+  <path d="M249 252l6-6 4 4 4-3 7 6" fill="none" stroke="#ffedc9" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="286" y="232" width="34" height="26" rx="8" fill="url(#hokwp-pv-tile4)" stroke="#6a3340"/>
+  <circle cx="308" cy="240" r="3.2" fill="#f6e4ff" opacity="0.82"/>
+  <path d="M291 252l6-6 4 4 4-3 7 6" fill="none" stroke="#f7e8ff" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="328" y="232" width="34" height="26" rx="8" fill="#3a1721" stroke="#6a3340"/>
+  <circle cx="350" cy="240" r="3.2" fill="#e8b45c" opacity="0.8"/>
+  <path d="M333 252l6-6 4 4 4-3 7 6" fill="none" stroke="#e8b45c" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Applied DSH background preview -->
+  <rect x="472" y="68" width="136" height="150" rx="14" fill="#241019" stroke="#5a2834"/>
+  <g clip-path="url(#hokwp-pv-mini-clip)">
+    <rect x="480" y="76" width="120" height="134" fill="url(#hokwp-pv-mini-bg)"/>
+    <circle cx="560" cy="108" r="30" fill="none" stroke="#ffe3aa" stroke-opacity="0.18" stroke-width="1.5"/>
+    <circle cx="560" cy="108" r="21" fill="#ffd88f" opacity="0.86"/>
+    <path d="M480 156c24-18 46-20 68-8 18-15 40-16 52-4v66H480z" fill="#3a1128" opacity="0.86"/>
+    <path d="M480 176c28-13 54-10 78 1 16-8 32-8 42-2v35H480z" fill="#1c0812" opacity="0.92"/>
+    <rect x="480" y="76" width="120" height="134" fill="#160810" opacity="0.24"/>
+    <rect x="490" y="84" width="44" height="5" rx="2.5" fill="#f6e7d3" opacity="0.86"/>
+    <rect x="490" y="93" width="26" height="3" rx="1.5" fill="#f6e7d3" opacity="0.42"/>
+    <rect x="490" y="132" width="86" height="24" rx="8" fill="#fff5e6" opacity="0.93"/>
+    <rect x="499" y="140" width="58" height="4" rx="2" fill="#7a4b56" opacity="0.75"/>
+    <rect x="499" y="147" width="40" height="4" rx="2" fill="#7a4b56" opacity="0.42"/>
+    <rect x="526" y="162" width="64" height="18" rx="7" fill="#f0c16b" opacity="0.95"/>
+    <rect x="536" y="169" width="44" height="4" rx="2" fill="#2a0e17" opacity="0.65"/>
+    <rect x="490" y="188" width="100" height="12" rx="6" fill="#2a1119" stroke="#e8b45c" stroke-opacity="0.45"/>
+    <rect x="499" y="192.5" width="42" height="3" rx="1.5" fill="#e8b45c" opacity="0.6"/>
+  </g>
+  <rect x="480" y="76" width="120" height="134" rx="10" fill="none" stroke="#f0c06a" stroke-opacity="0.4"/>
+  <rect x="472" y="228" width="136" height="30" rx="9" fill="#2c131c" stroke="#e8b45c" stroke-opacity="0.55"/>
+  <rect x="487" y="238" width="14" height="10" rx="2.5" fill="none" stroke="#e8b45c" stroke-width="1.5"/>
+  <path d="M494 248v2M490 250h8" fill="none" stroke="#e8b45c" stroke-width="1.3" stroke-linecap="round"/>
+  <rect x="509" y="241" width="86" height="5" rx="2.5" fill="#f5e5cf" opacity="0.82"/>
+</svg>

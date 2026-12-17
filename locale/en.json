@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Honor of Kings hero wallpapers",
-    "description": "Adds a “Honor wallpapers” entry to the sidebar. Browse and switch Honor of Kings heroes and skins, filter by class, view official artwork up to 3750 × 2112, preview fullscreen, download originals, and open the official image. “Set as DSH wallpaper” uses the selected artwork as the background of the DSH conversation area and sidebar (the same surfaces a theme skin covers), and the same button removes it again. The plugin syncs new heroes and skins from the official database, checks every six hours, and offers a “Sync official data” action. Artwork loads on demand through a local proxy from the official CDN, so viewing, syncing, and loading the background need a network connection; the catalog is cached locally."
+    "description": "Adds a “Honor wallpapers” entry to the sidebar. Browse and switch Honor of Kings heroes and skins, filter by class, view official artwork up to 3750 × 2112, preview fullscreen, download originals, and open the official image. “Set as DSH wallpaper” uses the selected artwork as the background of the DSH conversation area and sidebar (the same surfaces a theme skin covers), and the same button removes it again. The plugin syncs new heroes and skins from the official database, checks every six hours, and offers a “Sync official data” action. Artwork loads on demand through a local proxy from the official CDN, so viewing, syncing, and loading the background need a network connection; the catalog is cached locally.",
+    "detail": "docs/DETAIL.md"
   }
 }
